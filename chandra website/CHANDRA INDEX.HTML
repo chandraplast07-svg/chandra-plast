@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chandra Plast | Manufacturing Excellence</title>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@700&family=Inter:wght@400;600&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --navy: #0a2e5c;
+            --gold: #f1b400;
+            --white: #ffffff;
+            --light-bg: #f8fafc;
+        }
+
+        * { box-sizing: border-box; }
+        body { font-family: 'Inter', sans-serif; margin: 0; background: var(--light-bg); scroll-behavior: smooth; }
+
+        .top-bar { background: var(--navy); color: white; padding: 10px 5%; font-size: 0.85rem; display: flex; justify-content: space-between; border-bottom: 2px solid var(--gold); }
+        header { background: var(--white); padding: 20px 5%; display: flex; justify-content: space-between; align-items: center; position: sticky; top: 0; z-index: 1000; box-shadow: 0 2px 10px rgba(0,0,0,0.1); }
+        .brand h1 { font-family: 'Montserrat', sans-serif; font-size: 2rem; color: var(--navy); margin: 0; }
+        .tagline { color: var(--gold); font-size: 0.85rem; font-weight: 600; text-transform: uppercase; margin: 5px 0 0; }
+
+        .hero { background: linear-gradient(135deg, var(--navy) 65%, var(--gold) 100%); color: white; padding: 100px 5%; }
+        .hero h1 { font-size: 3.5rem; font-family: 'Montserrat', sans-serif; margin: 0; line-height: 1.1; }
+        .hero p { font-size: 1.25rem; margin: 25px 0; max-width: 700px; opacity: 0.9; }
+
+        .container { width: 90%; max-width: 1200px; margin: auto; padding: 80px 0; }
+        .section-title { text-align: center; margin-bottom: 50px; }
+        .section-title h2 { font-size: 2.2rem; color: var(--navy); font-family: 'Montserrat', sans-serif; }
+        .section-title hr { width: 50px; height: 4px; background: var(--gold); border: none; margin: 15px auto; }
+
+        .product-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 30px; }
+        .product-card { background: white; border-radius: 12px; overflow: hidden; border: 1px solid #e2e8f0; transition: 0.3s; text-align: center; display: flex; flex-direction: column; }
+        .product-card:hover { transform: translateY(-10px); box-shadow: 0 15px 35px rgba(0,0,0,0.1); }
+        .product-img { width: 100%; height: 280px; object-fit: contain; background: #fff; padding: 15px; }
+        .product-info { padding: 25px; flex-grow: 1; }
+        
+        .btn { display: inline-block; background: var(--navy); color: white; padding: 12px 25px; border-radius: 5px; text-decoration: none; font-weight: 600; transition: 0.3s; width: 100%; border: none; cursor: pointer; }
+        .btn:hover { background: var(--gold); color: var(--navy); }
+        .whatsapp-btn { background: #25d366; color: white; font-weight: 700; border-radius: 50px; padding: 15px 35px; width: auto; margin-top: 20px; text-decoration: none; display: inline-block; }
+
+        .contact-section { background: var(--white); padding: 80px 5%; text-align: center; border-top: 1px solid #eee; }
+        footer { background: #0a192f; color: #94a3b8; padding: 40px; font-size: 0.9rem; text-align: center; }
+    </style>
+</head>
+<body>
+
+    <div class="top-bar">
+        <span>📍 Gala No. 21, Amli Industrial Estate, Silvassa</span>
+        <span>📞 8347557662 | 9054330990 | 6354771385</span>
+    </div>
+
+    <header>
+        <div class="brand">
+            <h1>CHANDRA PLAST</h1>
+            <p class="tagline">Quality is not just our promise—It's our practice</p>
+        </div>
+        <div style="text-align: right; color: var(--navy); font-weight: 700;">
+            ISO 9001:2015 Certified
+        </div>
+    </header>
+
+    <section class="hero">
+        <div class="hero-content">
+            <h1>Premium Industrial <br>Packaging Solutions</h1>
+            <p>Manufacturer of high-quality Drum Accessories, Liner Bags, and Industrial Packing items. Established 2016.</p>
+            <a href="#products" class="btn" style="width: auto; background: var(--gold); color: var(--navy);">EXPLORE PRODUCTS</a>
+        </div>
+    </section>
+
+    <div class="container" id="products">
+        <div class="section-title">
+            <h2>Industrial Solutions</h2>
+            <hr>
+        </div>
+        
+        <div class="product-grid">
+            <div class="product-card">
+                <img src="1000427275.jpg" class="product-img" alt="Drum Accessories">
+                <div class="product-info">
+                    <h3>Drum Accessories</h3>
+                    <p>High-quality Bungs, Rings, and Seals.</p>
+                    <a href="tel:8347557662" class="btn">Enquire Now</a>
+                </div>
+            </div>
+
+            <div class="product-card">
+                <img src="1000427264.jpg" class="product-img" alt="Liner Bags">
+                <div class="product-info">
+                    <h3>Liner Bags</h3>
+                    <p>LDPE Industrial Liners (2" to 84").</p>
+                    <a href="tel:8347557662" class="btn">Enquire Now</a>
+                </div>
+            </div>
+
+            <div class="product-card" style="border-top: 5px solid var(--gold);">
+                <img src="1000427262.jpg" class="product-img" alt="Stretch Film">
+                <div class="product-info">
+                    <h3>Stretch Film</h3>
+                    <p>Durable high-tensile pallet wrapping.</p>
+                    <a href="tel:9054330990" class="btn">Request Quote</a>
+                </div>
+            </div>
+
+            <div class="product-card" style="border-top: 5px solid var(--gold);">
+                <img src="1000427259.jpg" class="product-img" alt="Interleaving Paper">
+                <div class="product-info">
+                    <h3>Interleaving Paper</h3>
+                    <p>Surface protection & material separation.</p>
+                    <a href="tel:6354771385" class="btn">Request Quote</a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <section class="contact-section">
+        <h2>Get In Touch</h2>
+        <p><strong>Location:</strong> Gala No. 21, Plot No. 31/42, Survey No. 126, Amli Industrial Estate, Silvassa.</p>
+        <p><strong>Email:</strong> chandraplast07@gmail.com</p>
+        <p><strong>Call:</strong> 8347557662 | 9054330990 | 6354771385</p>
+        <a href="https://wa.me/918347557662" class="whatsapp-btn">Chat on WhatsApp</a>
+    </section>
+
+    <footer>
+        &copy; 2026 Chandra Plast. Proudly ISO 9001:2015 Certified.
+    </footer>
+
+</body>
+</html>
